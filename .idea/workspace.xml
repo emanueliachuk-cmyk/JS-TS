@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="679ff3ae-b76a-4003-b3aa-dc571219211a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex001.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex002.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tela-login/Style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tela-login/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tela-login/script.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000046707054942" />
+      <entry key="S2" value="1.0836460190269417" />
+      <entry key="S5" value="1.4621999636778995" />
+      <entry key="S10" value="2.0381630915628017" />
+      <entry key="S30" value="3.045034051890067" />
+      <entry key="S60" value="3.468147303091058" />
+      <entry key="M2" value="3.7187513944795523" />
+      <entry key="M5" value="3.918234048248236" />
+      <entry key="M10" value="5.316179277061343" />
+      <entry key="M15" value="8.883346785131891" />
+      <entry key="M30" value="23.640683753657473" />
+      <entry key="H1" value="51.591406330972575" />
+      <entry key="H2" value="96.28831983033064" />
+      <entry key="H4" value="149.37912910642297" />
+      <entry key="D1" value="234.42180894749137" />
+      <entry key="W1" value="255.28777137287278" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="7.467955183519138E-182" />
+      <entry key="S10" value="2.7327904397432875E-91" />
+      <entry key="S30" value="6.643044782668406E-31" />
+      <entry key="S60" value="9.52131586349622E-16" />
+      <entry key="M2" value="4.760868183672169E-8" />
+      <entry key="M5" value="0.0029443835466337353" />
+      <entry key="M10" value="0.1409952664254056" />
+      <entry key="M15" value="0.5531605001402576" />
+      <entry key="M30" value="2.661171061132654" />
+      <entry key="H1" value="7.969819521930852" />
+      <entry key="H2" value="18.231839395313006" />
+      <entry key="H4" value="31.126281291481046" />
+      <entry key="D1" value="51.982591969194516" />
+      <entry key="W1" value="57.091766723504904" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.193236067496275E-19" />
+      <entry key="MS500" value="2.2467069943809393E-4" />
+      <entry key="S2" value="0.16807455155635614" />
+      <entry key="S5" value="0.7980553290498603" />
+      <entry key="S10" value="1.584456814024416" />
+      <entry key="S30" value="2.8402381150035505" />
+      <entry key="S60" value="3.3555324439560956" />
+      <entry key="M2" value="3.6594906104714333" />
+      <entry key="M5" value="3.896822599883874" />
+      <entry key="M10" value="5.4568365081987515" />
+      <entry key="M15" value="9.481254984235532" />
+      <entry key="M30" value="26.528136439303303" />
+      <entry key="H1" value="60.03678049826117" />
+      <entry key="H2" value="115.20563053743092" />
+      <entry key="H4" value="181.3299597825075" />
+      <entry key="D1" value="287.37173645984393" />
+      <entry key="W1" value="313.3747697395096" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MNZbsxe1oJaz0MlrDxUOInw0Ih" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.ex001.js.executor": "Run",
+    "Node.js.ex002.js.executor": "Run",
+    "Node.js.ex002.mjs.executor": "Run",
+    "Node.js.ex003.js.executor": "Run",
+    "Node.js.index.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_directory_selection": "/home/emanuel-iachuk/WebstormProjects/Tela-de-login/tela-login",
+    "last_opened_file_path": "/home/emanuel-iachuk/Documentos",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "/home/emanuel-iachuk/.config/JetBrains/WebStorm2026.3/node/versions/26.13.1/bin/node",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Exercicios" />
+      <recent name="$PROJECT_DIR$/tela-login" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="679ff3ae-b76a-4003-b3aa-dc571219211a" name="Changes" comment="" />
+      <created>1795193061485</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795193061485</updated>
+      <workItem from="1795193062407" duration="9786000" />
+      <workItem from="1795219750511" duration="971000" />
+      <workItem from="1795289324349" duration="2328000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

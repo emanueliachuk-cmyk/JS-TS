@@ -1,0 +1,138 @@
+/* ========================================
+   RESET GERAL — Limpa estilos padrão do navegador
+   ======================================== */
+
+/* Seleciona TODOS os elementos da página */
+* {
+    margin: 0;               /* Remove margens padrão */
+    padding: 0;             /* Remove espaçamentos internos padrão */
+    box-sizing: border-box; /* Faz com que a largura inclua borda e preenchimento */
+}
+
+/* ========================================
+   ESTILO DO CORPO DA PÁGINA
+   ======================================== */
+
+body {
+    /* Cria um fundo com cores em gradiente (diagonal de 45 graus) */
+    background: linear-gradient(
+            45deg,
+            #0f172a,   /* Cor 1 — azul escuro */
+            #312e81,   /* Cor 2 — roxo escuro */
+            #7c3aed,   /* Cor 3 — roxo vibrante */
+            #2563eb    /* Cor 4 — azul claro */
+    );
+    background-size: 400% 400%; /* Faz o gradiente ser maior que a tela — necessário para a animação */
+    animation: gradientMove 20s ease infinite; /* Aplica a animação que definimos lá embaixo */
+    min-height: 100vh;          /* Faz o fundo cobrir 100% da altura da tela */
+    font-family: Verdana, sans-serif; /* Fonte de texto padrão da página */
+    text-align: center;         /* Centraliza todo o texto da página */
+    padding: 20px;              /* Espaçamento interno das bordas da tela */
+}
+
+/* ========================================
+   TÍTULO PRINCIPAL (<h1>)
+   ======================================== */
+
+h1 {
+    color: #ffffff;             /* Cor do texto — branco */
+    margin-bottom: 20px;        /* Espaço abaixo do título */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Sombra leve no texto — deixa mais legível */
+}
+
+/* ========================================
+   PARÁGRAFOS (<p>)
+   ======================================== */
+
+p {
+    color: #f0f0f0;             /* Cor do texto — branco um pouco mais suave */
+    font-size: 18px;            /* Tamanho da fonte */
+    margin-bottom: 15px;        /* Espaço abaixo de cada parágrafo */
+}
+
+/* ========================================
+   FORMULÁRIO
+   ======================================== */
+
+form {
+    width: 300px;               /* Largura do formulário */
+    padding: 25px;              /* Espaçamento interno entre borda e conteúdo */
+    margin: 30px auto;          /* Espaço externo — "auto" nas laterais = centralizado */
+    background-color: white;    /* Cor de fundo do formulário */
+    border-radius: 12px;        /* Cantos arredondados */
+    border: none;               /* Sem borda visível */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Sombra — dá efeito de profundidade */
+}
+
+/* ========================================
+   RÓTULOS DOS CAMPOS (<label>)
+   ======================================== */
+
+label {
+    display: block;             /* Cada label ocupa uma linha inteira */
+    text-align: left;           /* Alinha o texto à esquerda */
+    margin-bottom: 6px;        /* Pequeno espaço abaixo do rótulo */
+    color: #333;                /* Cor do texto — cinza escuro */
+    font-size: 14px;            /* Tamanho menor que o conteúdo principal */
+    font-weight: 500;           /* Um pouco mais negrito, mas sem exagerar */
+}
+
+/* ========================================
+   CAMPOS DE ENTRADA (<input>)
+   ======================================== */
+
+input {
+    width: 100%;                /* Ocupa toda a largura disponível */
+    padding: 10px;              /* Espaçamento interno — deixa o texto não colado na borda */
+    border: 1px solid #ddd;     /* Borda cinza clara */
+    border-radius: 6px;         /* Cantos levemente arredondados */
+    margin-bottom: 15px;        /* Espaço abaixo de cada campo */
+    font-size: 14px;            /* Tamanho do texto digitado */
+    transition: border-color 0.3s; /* Animação suave quando a borda mudar de cor */
+}
+
+/* Estilo quando o campo está selecionado (clicado) */
+input:focus {
+    outline: none;              /* Remove a borda padrão do navegador */
+    border-color: #7c3aed;     /* Muda a cor da borda para roxo */
+}
+
+/* ========================================
+   BOTÃO
+   ======================================== */
+
+button {
+    background: linear-gradient(135deg, #7c3aed, #2563eb); /* Gradiente roxo→azul no botão */
+    color: white;               /* Cor do texto — branco */
+    padding: 12px 30px;         /* Espaçamento interno — altura e largura */
+    border: none;               /* Sem borda */
+    border-radius: 8px;         /* Cantos arredondados */
+    cursor: pointer;            /* Muda o cursor para mãozinha ao passar por cima */
+    font-size: 16px;            /* Tamanho do texto do botão */
+    font-weight: bold;          /* Texto em negrito */
+    transition: transform 0.1s, box-shadow 0.1s; /* Animação suave para efeito hover */
+    width: 100%;                /* Botão ocupa toda a largura do formulário */
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+button:hover {
+    transform: translateY(-2px); /* Move o botão 2px para cima — efeito de "flutuar" */
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.4); /* Sombra colorida embaixo */
+}
+
+/* ========================================
+   ANIMAÇÃO DO GRADIENTE DE FUNDO
+   ======================================== */
+
+/* Define a animação chamada "gradientMove" */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;    /* Posição inicial do gradiente */
+    }
+    50% {
+        background-position: 100% 50%;  /* Meio da animação — gradiente desliza para o outro lado */
+    }
+    100% {
+        background-position: 0% 50%;    /* Volta à posição inicial */
+    }
+}

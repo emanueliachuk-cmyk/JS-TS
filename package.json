@@ -1,0 +1,17 @@
+{
+  "name": "tela-de-login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tela-login/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
