@@ -27,12 +27,17 @@ if(menor === maior) menor = null;
 
 console.log(`Maior numero: ${maior}`);
 
-if (segundoMaior === -Infinity && segundoMenor === Infinity){
+if (segundoMaior === -Infinity){
 
     console.log("Não tem segundo maior")
 }else{
 console.log(`Segundo Maior numero: ${segundoMaior}`);
-console.log(`Segundo Menor numero: ${segundoMenor}`);
+}
+if(segundoMenor === Infinity){
+
+    console.log("Não tem segundo menor")
+}else{
+    console.log(`Segundo Menor numero: ${segundoMenor}`);
 }
 
 if(menor !== null){
