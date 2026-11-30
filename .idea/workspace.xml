@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="679ff3ae-b76a-4003-b3aa-dc571219211a" name="Changes" comment="refactor: Dividi a verificação de segundo Menor e segundo maior">
+    <list default="true" id="679ff3ae-b76a-4003-b3aa-dc571219211a" name="Changes" comment="&quot;feat(ex06): implementa calculo e validacao de notas&quot;">
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex005.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Exercicios/ex004.js" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex004.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,6 +19,7 @@
         <option value="CSS File" />
         <option value="HTML File" />
         <option value="JavaScript File" />
+        <option value="TypeScript File" />
       </list>
     </option>
   </component>
@@ -44,61 +45,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000036" />
-      <entry key="MS500" value="1.0023236736935772" />
-      <entry key="S2" value="1.7925463198507041" />
-      <entry key="S5" value="4.117908526488757" />
-      <entry key="S10" value="6.403281578708074" />
-      <entry key="S30" value="9.792581611804806" />
-      <entry key="S60" value="12.65812674993199" />
-      <entry key="M2" value="20.994242944790187" />
-      <entry key="M5" value="43.563819256084" />
-      <entry key="M10" value="66.95710251116512" />
-      <entry key="M15" value="84.121917400167" />
-      <entry key="M30" value="125.08138737177147" />
-      <entry key="H1" value="186.5667268587284" />
-      <entry key="H2" value="269.02587988645223" />
-      <entry key="H4" value="362.36988651008994" />
-      <entry key="D1" value="522.3802671778834" />
-      <entry key="W1" value="564.4040018741251" />
+      <entry key="MS100" value="8.17494510986143E-11" />
+      <entry key="MS500" value="0.009604991150426411" />
+      <entry key="S2" value="0.31306289731873377" />
+      <entry key="S5" value="0.6362270379870897" />
+      <entry key="S10" value="0.8927805869254729" />
+      <entry key="S30" value="1.9767778613744569" />
+      <entry key="S60" value="3.346503973321204" />
+      <entry key="M2" value="4.815043366007896" />
+      <entry key="M5" value="8.4301275554819" />
+      <entry key="M10" value="15.270212601952641" />
+      <entry key="M15" value="20.734488932742362" />
+      <entry key="M30" value="37.18096713952775" />
+      <entry key="H1" value="98.00708675897492" />
+      <entry key="H2" value="254.5708991049769" />
+      <entry key="H4" value="485.51636454876785" />
+      <entry key="D1" value="948.2231933120064" />
+      <entry key="W1" value="1081.4228004549157" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.757942332861086E-256" />
-      <entry key="S2" value="1.2886835810553796E-64" />
-      <entry key="S5" value="2.780087839674632E-26" />
-      <entry key="S10" value="1.6673595412131847E-13" />
-      <entry key="S30" value="5.5039785577021083E-5" />
-      <entry key="S60" value="0.007425229606418412" />
-      <entry key="M2" value="0.08907763608165803" />
-      <entry key="M5" value="0.5870270245993628" />
-      <entry key="M10" value="2.0519552092125903" />
-      <entry key="M15" value="4.135410194472024" />
-      <entry key="M30" value="11.84843275754733" />
-      <entry key="H1" value="25.647367726013023" />
-      <entry key="H2" value="44.544396329498205" />
-      <entry key="H4" value="66.30077280299253" />
-      <entry key="D1" value="104.18281102900343" />
-      <entry key="W1" value="114.18982808645065" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000274373372005" />
+      <entry key="S5" value="1.01497396398649" />
+      <entry key="S10" value="1.1223681821825588" />
+      <entry key="S30" value="1.4996675985636814" />
+      <entry key="S60" value="1.7621947393292792" />
+      <entry key="M2" value="2.110890131662083" />
+      <entry key="M5" value="3.0106454503844167" />
+      <entry key="M10" value="4.67359809873971" />
+      <entry key="M15" value="6.159253959737935" />
+      <entry key="M30" value="10.985700503029902" />
+      <entry key="H1" value="24.527536696317018" />
+      <entry key="H2" value="52.93550189741665" />
+      <entry key="H4" value="93.80287896035775" />
+      <entry key="D1" value="180.2327134892295" />
+      <entry key="W1" value="206.17145071012163" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.492705385052667E-4" />
-      <entry key="MS500" value="0.19238642462173322" />
-      <entry key="S2" value="1.4308606729065352" />
-      <entry key="S5" value="3.9195541800502305" />
-      <entry key="S10" value="6.2551596499154405" />
-      <entry key="S30" value="9.694786987519736" />
-      <entry key="S60" value="12.60207656862564" />
-      <entry key="M2" value="21.041874843523132" />
-      <entry key="M5" value="44.116541872103944" />
-      <entry key="M10" value="68.97379933840925" />
-      <entry key="M15" value="88.22163611908617" />
-      <entry key="M30" value="136.90198116559756" />
-      <entry key="H1" value="212.27028608221045" />
-      <entry key="H2" value="313.8413607077082" />
-      <entry key="H4" value="429.1963324178904" />
-      <entry key="D1" value="627.4615893531643" />
-      <entry key="W1" value="679.5786468559695" />
+      <entry key="MS100" value="0.004072131932220155" />
+      <entry key="MS500" value="0.34147065451115516" />
+      <entry key="S2" value="1.0660743237660026" />
+      <entry key="S5" value="1.5394523938457565" />
+      <entry key="S10" value="1.946434130607059" />
+      <entry key="S30" value="3.4140790947204884" />
+      <entry key="S60" value="5.050411171246379" />
+      <entry key="M2" value="6.880778730060964" />
+      <entry key="M5" value="11.405944523756" />
+      <entry key="M10" value="19.911702781042063" />
+      <entry key="M15" value="26.864216973915692" />
+      <entry key="M30" value="48.139326811654584" />
+      <entry key="H1" value="122.50688922264217" />
+      <entry key="H2" value="307.53596403691506" />
+      <entry key="H4" value="579.5428928852859" />
+      <entry key="D1" value="1129.2422513586891" />
+      <entry key="W1" value="1288.560607780555" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -110,34 +111,37 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.ex001.js.executor": "Run",
-    "Node.js.ex002.js.executor": "Run",
-    "Node.js.ex002.mjs.executor": "Run",
-    "Node.js.ex003.js.executor": "Run",
-    "Node.js.ex004.js.executor": "Run",
-    "Node.js.index.js.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main-",
-    "javascript.preferred.runtime.type.id": "node",
-    "last_directory_selection": "/home/emanuel-iachuk/WebstormProjects/Tela-de-login/tela-login",
-    "last_opened_file_path": "/home/emanuel-iachuk/Documentos",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "/home/emanuel-iachuk/.config/JetBrains/WebStorm2026.3/node/versions/26.13.1/bin/node",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.ex001.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex002.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex002.mjs.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex003.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex004.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex005.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.ex006.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main-&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_directory_selection&quot;: &quot;/home/emanuel-iachuk/WebstormProjects/Tela-de-login/tela-login&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/emanuel-iachuk/Documentos&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;/home/emanuel-iachuk/.config/JetBrains/WebStorm2026.3/node/versions/26.13.1/bin/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/emanuel-iachuk/.local/share/JetBrains/Toolbox/apps/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Exercicios" />
@@ -147,7 +151,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -163,7 +167,15 @@
       <workItem from="1795289324349" duration="3266000" />
       <workItem from="1795365664943" duration="3231000" />
       <workItem from="1795378874346" duration="4854000" />
-      <workItem from="1795431486632" duration="944000" />
+      <workItem from="1795431486632" duration="2438000" />
+      <workItem from="1795551292070" duration="1008000" />
+      <workItem from="1795605151038" duration="930000" />
+      <workItem from="1795653026746" duration="2024000" />
+      <workItem from="1795691632817" duration="668000" />
+      <workItem from="1795733022703" duration="10000" />
+      <workItem from="1795824582158" duration="1192000" />
+      <workItem from="1795975245513" duration="2569000" />
+      <workItem from="1796044121792" duration="7359000" />
     </task>
     <task id="LOCAL-00001" summary="Novos desafios">
       <option name="closed" value="true" />
@@ -189,7 +201,23 @@
       <option name="project" value="LOCAL" />
       <updated>1795432052115</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="refactor: Dividi a verificação de segundo Menor e segundo maior">
+      <option name="closed" value="true" />
+      <created>1795432484336</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1795432484336</updated>
+    </task>
+    <task id="LOCAL-00005" summary="&quot;feat(ex06): implementa calculo e validacao de notas&quot;">
+      <option name="closed" value="true" />
+      <created>1796054685269</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796054685269</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -210,6 +238,8 @@
     <MESSAGE value="Novos desafios" />
     <MESSAGE value="feat: Encontrar maior, segundo maior, menor e segundo menor numero" />
     <MESSAGE value="feat: Contabilizar quantas vezes o nome aparece no Array e em quais posições eles se encontram" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: Contabilizar quantas vezes o nome aparece no Array e em quais posições eles se encontram" />
+    <MESSAGE value="refactor: Dividi a verificação de segundo Menor e segundo maior" />
+    <MESSAGE value="&quot;feat(ex06): implementa calculo e validacao de notas&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="&quot;feat(ex06): implementa calculo e validacao de notas&quot;" />
   </component>
 </project>
