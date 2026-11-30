@@ -1,6 +1,6 @@
 
 const verificarNotas = (
-    notas: number[] | undefined
+    notas: unknown[] | undefined
 ):
     | { sucesso: true; media: number }
     | { sucesso: false; erros: string[] } => {
@@ -8,7 +8,10 @@ const verificarNotas = (
     let erros: string[] = [];
     let soma: number = 0;
 
-    if (notas === undefined || notas.length === 0) {
+    if (notas === undefined
+        || notas.length === 0
+        || notas.every((nota) => nota === undefined || nota === null)
+    ) {
         return {
             sucesso: false,
             erros: ["Nenhuma nota foi informada."]
@@ -19,10 +22,15 @@ const verificarNotas = (
 
     for (const nota of notas) {
         contador++
+        if(typeof nota !== "number" || !Number.isFinite(nota)) {
+
+            erros.push(`O valor na posição ${contador} Não é um Número`);
+            continue;
+        }
         if (nota < 0) {
             erros.push(`A nota da posição ${contador} não pode ser negativa.`);
-        }
 
+        }
         if (nota > 10) {
             erros.push(`A nota da posição ${contador} não pode ser maior que 10.`);
         }
@@ -43,7 +51,7 @@ const verificarNotas = (
     };
 };
 
-const resultado = verificarNotas([-9, -9, 11]);
+const resultado = verificarNotas([undefined]);
 
 if (resultado.sucesso) {
 
